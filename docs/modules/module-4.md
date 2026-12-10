@@ -33,20 +33,4 @@ facts and sources, and good prompts don't replace good judgment.
 
 ### Reflection
 
-<div class="todo" markdown="1">
-**TODO: Module 4 reflection, 150+ words.** Replace this callout with your own
-writing.
-
-From the Module 5 assignment guidelines:
-
-> Showcase the work you created in each of the four modules. You can embed
-> your final submissions, flyers you created, or take screenshots of certain
-> portions of your assignments and write a 150+ word reflection about each
-> module. The reflection should focus on what you did in each module, what
-> challenged you, and what rhetorical or design choices were effective. You
-> can also use other relevant pictures in each section.
-
-**TODO: Confirm this page is your Module 4.** It was filled in from the Critical AI
-Literacy workshop file. If your Module 4 major assignment was something else,
-swap the artifact.
-</div>
+This module focused heavily on AI use. The assignment was the creation of a flyer informing people on best AI practices. We split the work between the two of us, where I focused on the design of the flyer with one of the writing segments, while my partner focused on the rest of the writing. Here, the colors stemmed from an initial template designed like a clipboard. I liked the palette and made use of it, simplifying the shape language to split the different segments of the flyer. The title’s white background makes it stand out, and, at the top of the flyer, it spits out the main hook immediately. Similarly, at the bottom, the main point is shown: Always Check Its Work. Then, the 3 subpoints were held inbetween, which all focus on the ways irresponsible AI use can be unethical, not just hurting you, but others as well. Overall, I found this assignment a fresh approach to technical writing, not just focusing on the subject, but making use of it.
