@@ -1,43 +1,43 @@
-# Welcome to Jekyll!
+# Site settings for the Technical Communication Digital Portfolio.
 #
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
+# TODO: confirm the three values marked below, then delete these TODO comments.
 
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
-title: DigMz
+# TODO: replace with the title you want in the header and browser tab,
+# e.g. "Diego Martinez | Technical Communication Portfolio"
+title: Technical Communication Portfolio
+
+# TODO: confirm which address is your professional contact.
+# This renders in the footer of every page and on the Bio page.
 email: digmz742@gmail.com
-description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
-# twitter_username: jekyllrb
-github_username:  DigMz
+
+# TODO: replace with your name as it should appear in the footer.
+author: DigMz
+
+description: >-
+  A digital portfolio of technical communication work: four course modules,
+  a disciplinary style guide, and a professional profile.
+
+baseurl: ""
+url: "https://digmz.github.io"
+
+github_username: DigMz
 
 # Build settings
 markdown: kramdown
 theme: minima
-plugins:
-  - jekyll-feed
+
+# Note: the github-pages gem bundles jekyll-feed, so an empty feed.xml is
+# still generated. It has no entries and is not linked in the nav, so it is
+# left alone rather than fought with.
+
+# Navigation comes from _data/nav.yml via the custom _includes/header.html
+# override, so minima's automatic page list is not used.
 
 # Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - Makefile
+  - vendor/
+  - assets/docs/README.md
+  - assets/images/README.md

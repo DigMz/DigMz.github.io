@@ -3,8 +3,222 @@
 
 @import "minima";
 
-.repo-grid-heading,
-.post-list-heading {
+// ---------------------------------------------------------------------------
+// Accessibility helpers
+// ---------------------------------------------------------------------------
+
+// Visible only to screen readers.
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+// Keyboard users can jump past the nav.
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: $spacing-unit / 2;
+  z-index: 10;
+  padding: 8px 16px;
+  background-color: $background-color;
+  border: 2px solid $brand-color;
+  border-radius: 4px;
+  color: $brand-color;
+  text-decoration: none;
+
+  &:focus {
+    top: 8px;
+  }
+}
+
+// A single consistent focus ring for every interactive element.
+a:focus-visible,
+button:focus-visible,
+label:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid $brand-color;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+// ---------------------------------------------------------------------------
+// Navigation (overrides minima's flat nav to support a dropdown)
+// ---------------------------------------------------------------------------
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-list__item {
+  margin: 0;
+
+  &:not(:last-child) {
+    margin-right: 20px;
+  }
+}
+
+.site-nav {
+  .page-link[aria-current="page"],
+  .page-link--current-section {
+    font-weight: 700;
+    border-bottom: 2px solid $brand-color;
+  }
+}
+
+.nav-dropdown__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  font-family: inherit;
+  font-size: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-dropdown__caret {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid currentColor;
+}
+
+.nav-list__item--has-children {
+  position: relative;
+}
+
+.nav-submenu {
+  margin: 0;
+  padding: 8px 0;
+  list-style: none;
+
+  li {
+    margin: 0;
+  }
+
+  .page-link {
+    display: block;
+    padding: 6px 20px;
+    white-space: nowrap;
+
+    &:hover {
+      background-color: rgba($brand-color, 0.1);
+    }
+  }
+}
+
+// Desktop: the submenu is a floating panel.
+@media screen and (min-width: #{$on-palm + 1px}) {
+  .nav-submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 5;
+    min-width: 180px;
+    background-color: $background-color;
+    border: 1px solid $grey-color-light;
+    border-radius: 5px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: none;
+  }
+
+  // Without JS, keyboard focus still reveals the submenu.
+  .nav-list__item--has-children:not(.js-dropdown):hover .nav-submenu,
+  .nav-list__item--has-children:not(.js-dropdown):focus-within .nav-submenu,
+  .nav-list__item--has-children.is-open .nav-submenu {
+    display: block;
+  }
+}
+
+// Mobile: everything flattens into minima's checkbox drawer.
+@include media-query($on-palm) {
+  .nav-list {
+    display: block;
+    text-align: right;
+  }
+
+  .nav-list__item:not(:last-child) {
+    margin-right: 0;
+  }
+
+  .nav-dropdown__toggle {
+    // The drawer already shows the children, so the toggle is just a label.
+    display: block;
+    width: 100%;
+    padding: 5px 10px;
+    text-align: right;
+    cursor: default;
+  }
+
+  .nav-dropdown__caret {
+    display: none;
+  }
+
+  .nav-submenu {
+    padding: 0;
+
+    .page-link {
+      padding: 5px 10px 5px 24px;
+      text-align: right;
+    }
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Placeholder callouts — deliberately loud so nothing unfinished ships.
+// Every one of these must be removed from the content before submitting.
+// ---------------------------------------------------------------------------
+
+.todo {
+  margin: $spacing-unit / 2 0;
+  padding: 16px 20px;
+  background-color: #fff8e1;
+  border: 2px dashed #c77700;
+  border-radius: 6px;
+  color: #5c3800;
+
+  > :first-child {
+    margin-top: 0;
+  }
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+
+  &::before {
+    content: "⚠ TO DO — replace before submitting";
+    display: block;
+    margin-bottom: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  code {
+    background-color: rgba(0, 0, 0, 0.06);
+    border: none;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Cards (projects grid + module grid share one pattern)
+// ---------------------------------------------------------------------------
+
+.section-heading {
   display: flex;
   align-items: center;
   text-align: center;
@@ -19,14 +233,14 @@
   }
 }
 
-.repo-grid {
+.card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
   gap: 20px;
   margin-top: 20px;
 }
 
-.repo-card {
+.card {
   display: block;
   padding: 20px;
   border: 1px solid $grey-color-light;
@@ -40,30 +254,92 @@
   }
 }
 
-.repo-card__title {
+.card__title {
   margin: 0 0 8px;
   font-size: 18px;
 }
 
-.repo-card__description {
+.card__description {
   margin: 0;
   font-size: 15px;
   color: $grey-color-dark;
 }
 
-.post-list {
-  max-height: 400px;
-  overflow-y: auto;
+// ---------------------------------------------------------------------------
+// Home page intro
+// ---------------------------------------------------------------------------
+
+.intro {
+  display: flex;
+  gap: $spacing-unit;
+  align-items: flex-start;
+  margin-bottom: $spacing-unit;
 }
 
-.post-list > li {
-  padding-bottom: $spacing-unit / 2;
-  border-bottom: 1px solid $grey-color-light;
+// Sized for both the <svg> placeholder and the <img> that replaces it.
+.intro__portrait {
+  flex: 0 0 180px;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
 
-  &:last-child {
-    border-bottom: none;
+.intro__body > :first-child {
+  margin-top: 0;
+}
+
+@include media-query($on-palm) {
+  .intro {
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+  }
+
+  .intro__portrait {
+    flex-basis: auto;
   }
 }
+
+// ---------------------------------------------------------------------------
+// Embedded artifacts
+// ---------------------------------------------------------------------------
+
+.artifact {
+  margin: $spacing-unit 0;
+}
+
+.artifact__frame {
+  width: 100%;
+  height: 560px;
+  border: 1px solid $grey-color-light;
+  border-radius: 6px;
+}
+
+.artifact__caption {
+  margin-top: 8px;
+  font-size: 15px;
+}
+
+// Screenshots and any other inline media must never overflow.
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+figure {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+// Wide tables scroll inside their own container.
+.table-scroll {
+  overflow-x: auto;
+}
+
+// ---------------------------------------------------------------------------
+// Dark mode
+// ---------------------------------------------------------------------------
 
 @media (prefers-color-scheme: dark) {
   $dark-background: #181818;
@@ -71,6 +347,8 @@
   $dark-grey-light: #3a3a3a;
   $dark-grey-dark: #b3b3b3;
   $dark-code-background: #1f1f2e;
+  // Lightened so link and accent text clears 4.5:1 on the dark background.
+  $dark-brand: lighten($brand-color, 20%);
 
   body {
     background-color: $dark-background;
@@ -78,15 +356,28 @@
   }
 
   a {
-    color: $brand-color;
+    color: $dark-brand;
 
     &:visited {
-      color: lighten($brand-color, 15%);
+      color: lighten($dark-brand, 8%);
     }
 
     &:hover {
       color: $dark-text;
     }
+  }
+
+  .skip-link {
+    background-color: $dark-background;
+    border-color: $dark-brand;
+    color: $dark-brand;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  label:focus-visible,
+  [tabindex]:focus-visible {
+    outline-color: $dark-brand;
   }
 
   .site-header {
@@ -104,6 +395,11 @@
       color: $dark-text;
     }
 
+    .page-link[aria-current="page"],
+    .page-link--current-section {
+      border-bottom-color: $dark-brand;
+    }
+
     @include media-query($on-palm) {
       background-color: $dark-background;
       border-color: $dark-grey-light;
@@ -114,15 +410,27 @@
     }
   }
 
+  .nav-dropdown__toggle {
+    color: $dark-text;
+  }
+
+  @media screen and (min-width: #{$on-palm + 1px}) {
+    .nav-submenu {
+      background-color: #222222;
+      border-color: $dark-grey-light;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    }
+  }
+
+  .nav-submenu .page-link:hover {
+    background-color: rgba($dark-brand, 0.18);
+  }
+
   .site-footer {
     border-top-color: $dark-grey-light;
   }
 
   .footer-col-wrapper {
-    color: $dark-grey-dark;
-  }
-
-  .post-meta {
     color: $dark-grey-dark;
   }
 
@@ -132,19 +440,36 @@
     background-color: $dark-code-background;
   }
 
-  .repo-card {
-    border-color: $dark-grey-light;
+  .todo {
+    background-color: #2b2208;
+    border-color: #d4941f;
+    color: #ffe2a8;
 
-    &:hover {
-      border-color: $brand-color;
+    code {
+      background-color: rgba(255, 255, 255, 0.1);
     }
   }
 
-  .repo-card__description {
+  .card {
+    border-color: $dark-grey-light;
+
+    &:hover {
+      border-color: $dark-brand;
+    }
+  }
+
+  .card__description {
     color: $dark-grey-dark;
   }
 
-  .post-list > li {
-    border-bottom-color: $dark-grey-light;
+  .section-heading {
+    &::before,
+    &::after {
+      background-color: $dark-brand;
+    }
+  }
+
+  .artifact__frame {
+    border-color: $dark-grey-light;
   }
 }

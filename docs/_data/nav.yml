@@ -1,0 +1,25 @@
+# Site navigation, in display order.
+# Items with `children` render as a dropdown on desktop and an indented
+# list inside the mobile drawer.
+- title: Home
+  url: /
+
+- title: Modules
+  url: /modules/
+  children:
+    - title: Overview
+      url: /modules/
+    - title: "Module 1"
+      url: /modules/module-1/
+    - title: "Module 2"
+      url: /modules/module-2/
+    - title: "Module 3"
+      url: /modules/module-3/
+    - title: "Module 4"
+      url: /modules/module-4/
+
+- title: Style Guide
+  url: /style-guide/
+
+- title: Bio
+  url: /bio/

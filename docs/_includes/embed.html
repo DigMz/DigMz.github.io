@@ -1,0 +1,23 @@
+{%- comment -%}
+  Embeds a PDF artifact with an always-visible download link.
+
+  An <iframe> alone is not enough: some browsers and mobile devices refuse to
+  render inline PDFs, so the link below is the accessible fallback and must
+  stay visible rather than only appearing inside the frame.
+
+  Usage:
+    {% include embed.html src="/assets/docs/module-1.pdf" title="Module 1: Technical Definition" %}
+{%- endcomment -%}
+<figure class="artifact">
+  <iframe
+    class="artifact__frame"
+    src="{{ include.src | relative_url }}"
+    title="{{ include.title | escape }}"
+    loading="lazy"
+  ></iframe>
+  <figcaption class="artifact__caption">
+    <a href="{{ include.src | relative_url }}">
+      Download &ldquo;{{ include.title | escape }}&rdquo; (PDF)
+    </a>
+  </figcaption>
+</figure>
