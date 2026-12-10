@@ -29,23 +29,15 @@ copy.
 ### Reflection
 
 <div class="todo" markdown="1">
-**Write your Module 1 reflection here: 150 words minimum.** The rubric asks
-this reflection to address three things, so make sure each one is clearly
-present:
+**TODO: Module 1 reflection, 150+ words.** Replace this callout with your own
+writing.
 
-1. **What you did in this module** &mdash; the assignment, its purpose, and who
-   the intended audience was.
-2. **What challenged you** &mdash; be concrete about a specific difficulty and
-   how you worked through it.
-3. **What rhetorical or design choices were effective** &mdash; name the actual
-   choices (document structure, headings, visuals, tone, level of technical
-   detail for the audience) and explain *why* they worked.
+From the Module 5 assignment guidelines:
 
-Points from your own submission you could build on: your email moves from
-introduction, to context about software engineering documentation, to one
-direct question; and your analysis credits the IEEE email's white space,
-bullet lists, and links, plus its use of shared jargon (IEEE, COM, ad hoc)
-that its audience already knows.
-
-Delete this callout once your reflection replaces it.
+> Showcase the work you created in each of the four modules. You can embed
+> your final submissions, flyers you created, or take screenshots of certain
+> portions of your assignments and write a 150+ word reflection about each
+> module. The reflection should focus on what you did in each module, what
+> challenged you, and what rhetorical or design choices were effective. You
+> can also use other relevant pictures in each section.
 </div>

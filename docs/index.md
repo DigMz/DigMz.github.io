@@ -23,32 +23,22 @@ title: Welcome
 </div>
 
 <div class="todo" markdown="1">
-**Write your Home / Welcome section here: 250&ndash;300 words.** Replace this
-callout entirely. The assignment asks this section to cover:
+**TODO: Home / Welcome, approx. 250&ndash;300 words.** Replace this callout with
+your own writing.
 
-1. **Who you are** &mdash; your name, your major, and your university.
-2. **Your career interests** &mdash; the roles, industries, or graduate paths
-   you are aiming at.
-3. **A synthesis of what effective technical communication means in your
-   field now, compared with how you saw it at the beginning of the semester.**
-   This third part carries the most weight: name something specific that
-   changed in how you write, not just that you "learned a lot."
+From the Module 5 assignment guidelines:
 
-   A ready-made "before" for this comparison: in your Module 1 email
-   (September) you described software engineering communication as Git
-   commits, issue trackers, and documentation for teammates. Your "after" can
-   draw on what Modules 2&ndash;4 added: writing for a beginner audience,
-   backing a recommendation with user research, and checking AI output.
+> Introduce yourself, your major, and your career interests. You can use your
+> picture or an avatar or any image that you think best represents you.
+> Provide a synthesis of what effective technical communication means in your
+> field now compared to the beginning of the semester.
 
-**Replace the placeholder image.** Save your photo or avatar to
-`docs/assets/images/`, then swap the `<svg>` block above for an image tag:
+**Image:** save your photo to `docs/assets/images/`, then swap the `<svg>`
+block above for an image tag with real alt text:
 
     <img class="intro__portrait"
          src="{{ '/assets/images/your-file.jpg' | relative_url }}"
          alt="A real description of the image" />
-
-Give it meaningful `alt` text for screen-reader users. If you would rather not
-use an image at all, delete the whole `<div class="intro">` block.
 </div>
 
 <h2 class="section-heading">The Four Modules</h2>

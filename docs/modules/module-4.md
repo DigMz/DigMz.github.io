@@ -34,27 +34,19 @@ facts and sources, and good prompts don't replace good judgment.
 ### Reflection
 
 <div class="todo" markdown="1">
-**Write your Module 4 reflection here: 150 words minimum.** The rubric asks
-this reflection to address three things, so make sure each one is clearly
-present:
+**TODO: Module 4 reflection, 150+ words.** Replace this callout with your own
+writing.
 
-1. **What you did in this module** &mdash; the assignment, its purpose, and who
-   the intended audience was.
-2. **What challenged you** &mdash; be concrete about a specific difficulty and
-   how you worked through it.
-3. **What rhetorical or design choices were effective** &mdash; name the actual
-   choices (document structure, headings, visuals, tone, level of technical
-   detail for the audience) and explain *why* they worked.
+From the Module 5 assignment guidelines:
 
-Points from the workshop you could build on: what the CLEAR prompt changed in
-the output; the share-out takeaway "make sure AI does what you want, not what
-it wants"; your exit-ticket commitment to review AI-written code for accuracy
-and taste; and how the flyer's headings, short text blocks, and closing call
-to action make it readable in 20&ndash;30 seconds.
+> Showcase the work you created in each of the four modules. You can embed
+> your final submissions, flyers you created, or take screenshots of certain
+> portions of your assignments and write a 150+ word reflection about each
+> module. The reflection should focus on what you did in each module, what
+> challenged you, and what rhetorical or design choices were effective. You
+> can also use other relevant pictures in each section.
 
-**Confirm this page is your Module 4.** It was filled in from the Critical AI
+**TODO: Confirm this page is your Module 4.** It was filled in from the Critical AI
 Literacy workshop file. If your Module 4 major assignment was something else,
 swap the artifact.
-
-Delete this callout once your reflection replaces it.
 </div>

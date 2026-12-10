@@ -37,9 +37,10 @@ resolves the Gemfile from scratch and fails on `wdm` — a Windows-only gem that
 
 ## Placeholder state — read before editing content
 
-**The portfolio is intentionally unfinished.** Roughly 39 `TODO` markers across 7 files are
-scaffolding for prose that only the repo owner can write: the four module reflections, the Home
-welcome synthesis, the style-guide principles, and the professional bio. They render as loud orange
+**The portfolio is intentionally unfinished.** The remaining `TODO` markers are scaffolding for
+prose that only the repo owner can write: the four module reflections, the Home welcome synthesis,
+the style-guide principles, and the professional bio. Each callout quotes the exact Module 5
+assignment prompt for its section. The owner has asked not to have this prose written for them. They render as loud orange
 dashed `.todo` callouts on the page, by design, so none ships unnoticed.
 
 **Do not invent this content.** It is the owner's actual coursework, academic history, and personal
@@ -55,9 +56,8 @@ grep -rn "TODO" docs --exclude-dir=_site    # must return nothing
 `docs/assets/main.scss` is deliberately worded to avoid the literal string `TODO` (its comments say
 "placeholder callouts" instead) so it never false-positives in that grep. Keep it that way.
 
-Still unresolved in `docs/_config.yml`: `title`, `author`, and which email is the professional one
-(`digmz742@gmail.com` is configured; the git account uses `diegomtz1080@gmail.com`). The GitHub
-Pages source also needs confirming as `main` / `/docs` in repo settings.
+`docs/_config.yml` `title`, `author`, and the public email (`digmz742@gmail.com`) were confirmed by
+the owner. The GitHub Pages source also needs confirming as `main` / `/docs` in repo settings.
 
 ## Architecture
 

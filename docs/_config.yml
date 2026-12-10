@@ -1,17 +1,11 @@
 # Site settings for the Technical Communication Digital Portfolio.
-#
-# TODO: confirm the three values marked below, then delete these TODO comments.
 
-# TODO: replace with the title you want in the header and browser tab,
-# e.g. "Diego Martinez | Technical Communication Portfolio"
-title: Technical Communication Portfolio
+title: "Diego Martinez | Technical Communication Portfolio"
 
-# TODO: confirm which address is your professional contact.
-# This renders in the footer of every page and on the Bio page.
+# Professional contact. Renders in the footer of every page and on the Bio page.
 email: digmz742@gmail.com
 
-# TODO: replace with your name as it should appear in the footer.
-author: DigMz
+author: Diego Martinez
 
 description: >-
   A digital portfolio of technical communication work: four course modules,
