@@ -28,16 +28,4 @@ copy.
 
 ### Reflection
 
-<div class="todo" markdown="1">
-**TODO: Module 1 reflection, 150+ words.** Replace this callout with your own
-writing.
-
-From the Module 5 assignment guidelines:
-
-> Showcase the work you created in each of the four modules. You can embed
-> your final submissions, flyers you created, or take screenshots of certain
-> portions of your assignments and write a 150+ word reflection about each
-> module. The reflection should focus on what you did in each module, what
-> challenged you, and what rhetorical or design choices were effective. You
-> can also use other relevant pictures in each section.
-</div>
+In this module, I wrote a professional email and analyzed an IEEE email as an exercise in understanding email composition and general technical writing, particularly in the management of technical terms. It was quite challenging for me to read through the breadth of the email and recognize terms that would be technical in nature, even though they would not seem as such to me. Similarly, I had to think of an email in a new light, not as a block of text but as a visual design. The way words are formatted can deeply impact how they’re read and interpreted within the mind of your audience, and this is a framework I had to come to recognize and operate under. I made the choice to organize my own analysis in different segments: the literal contents, the visual design, and the tone of the text itself, along with examples of technical wording throughout. This, along with the descriptive rhetoric, I feel was successful in outlining the email, as well as my own professional email I had written.
