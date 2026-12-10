@@ -44,16 +44,4 @@ been redacted or blurred in this public copy.
 
 ### Reflection
 
-<div class="todo" markdown="1">
-**TODO: Module 3 reflection, 150+ words.** Replace this callout with your own
-writing.
-
-From the Module 5 assignment guidelines:
-
-> Showcase the work you created in each of the four modules. You can embed
-> your final submissions, flyers you created, or take screenshots of certain
-> portions of your assignments and write a 150+ word reflection about each
-> module. The reflection should focus on what you did in each module, what
-> challenged you, and what rhetorical or design choices were effective. You
-> can also use other relevant pictures in each section.
-</div>
+This module was an assignment based in creating a document suggesting deisgn changes for anything we found we could improve within the real world. For the assignment me and my partner had chosen the UTRGV Assist site for students. My work focused mostly on the redesign of the site, survey questions, and a little of the writing, while my partner focused on conducting the survey, compiling artifacts, and a majority of the writing. A big challenge of this project for me was creating the redesign. Often I had to consider the visual weight of elements, what is most important, what could be improved, and how much of the old design to preserve. The truth is that while the current site holds many problems, it is what people are used to, and drastic changes could invite frustration, even if it is technically better. I tried to interpret the site’s design as a series of branching paths of navigation. The most taken paths, such as moving to registration, was kept mostly the same, focusing the redesign on better visual quality. Other paths were changed differently, accounting for utility, importance, and current ease of use to redesign it to be easier or harder to access.
