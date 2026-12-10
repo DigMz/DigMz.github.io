@@ -332,6 +332,23 @@ figure {
   margin-right: 0;
 }
 
+figcaption {
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+// Before/after screenshots sit side by side, and stack on small screens.
+.figure-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $spacing-unit;
+  align-items: start;
+
+  @include media-query($on-palm) {
+    grid-template-columns: 1fr;
+  }
+}
+
 // Wide tables scroll inside their own container.
 .table-scroll {
   overflow-x: auto;

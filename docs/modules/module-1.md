@@ -2,33 +2,29 @@
 layout: page
 title: "Module 1"
 permalink: /modules/module-1/
-summary: "TODO: one-line description of the Module 1 assignment."
+summary: "A professional inquiry email to an instructor, paired with a rhetorical and design analysis of a real IEEE 802.3 working-group email."
 ---
 
-## TODO: Assignment title
-
-<div class="todo" markdown="1">
-**Replace `summary` in this page's front matter** with a one-line description
-of the assignment. It appears on the Home page and the Modules overview card.
-
-**Replace the heading above** with the real assignment name (for example,
-"Technical Definition" or "Instruction Set").
-</div>
+## Professional Email &amp; Rhetorical Analysis
 
 ### The artifact
 
-<div class="todo" markdown="1">
-**Add your final submission here.** Two options:
+Module 1 had two parts. The first is a compose-ready professional email to my
+instructor that introduces my field, software engineering, and explains how
+communication works there: version control commits, issue trackers, and
+project documentation that lets a team maintain code for years. The email then
+asks a specific question about how the next assignment would be graded.
 
-- **A PDF (recommended).** Put the file in `docs/assets/docs/`, then replace
-  this callout with:
-  `{% raw %}{% include embed.html src="/assets/docs/module-1.pdf" title="Module 1: Your Title" %}{% endraw %}`
-  Committing the PDF to the repo avoids the broken Google Drive sharing
-  permissions the assignment checklist warns about.
-- **Screenshots.** Put images in `docs/assets/images/` and add them with
-  `![Descriptive alt text](/assets/images/your-file.png)`. Every image needs
-  real alt text describing what it shows.
-</div>
+The second part is a rhetorical and design analysis of a real email sent to
+the IEEE 802.3 Channel Operating Margin (COM) ad hoc mailing list. The analysis
+looks at the email's purpose and exigence, its audience of working-group
+members, and how its design (white space, bulleted lists, and linked
+procedures) lets readers find dates and submission rules quickly.
+
+{% include embed.html src="/assets/docs/module-1.pdf" title="Module 1: Professional Email and Rhetorical Analysis" %}
+
+My student ID and university email address have been redacted from this public
+copy.
 
 ### Reflection
 
@@ -44,6 +40,12 @@ present:
 3. **What rhetorical or design choices were effective** &mdash; name the actual
    choices (document structure, headings, visuals, tone, level of technical
    detail for the audience) and explain *why* they worked.
+
+Points from your own submission you could build on: your email moves from
+introduction, to context about software engineering documentation, to one
+direct question; and your analysis credits the IEEE email's white space,
+bullet lists, and links, plus its use of shared jargon (IEEE, COM, ad hoc)
+that its audience already knows.
 
 Delete this callout once your reflection replaces it.
 </div>
