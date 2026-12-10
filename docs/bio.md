@@ -7,35 +7,25 @@ permalink: /bio/
 # Professional Bio
 
 <div class="todo" markdown="1">
-**Write your professional bio here: 150&ndash;200 words.**
+**TODO: Professional Bio &amp; Future Application, approx. 150&ndash;200 words.**
+Replace this callout with your own writing.
 
-**Write it in third person.** The assignment is explicit about this and it is
-an easy place to lose points. Not *"I am a computer science student&hellip;"*
-but *"[Your Name] is an undergraduate computer science student at the
-University of Texas Rio Grande Valley."*
+From the Module 5 assignment guidelines:
 
-Cover both halves:
-
-1. **The profile** &mdash; your background, your technical strengths, and the
-   work you have done. (Material you can draw on: C++, Rust, and Java;
-   Vulkan, OpenGL, and SDL3; Linux environments. Your VE2D engine and PunchKO
-   projects are concrete evidence &mdash; use them.)
-2. **Future application** &mdash; how you will carry the technical
-   communication skills from this portfolio into upcoming internships,
-   graduate studies, or your post-graduation career. Be specific about the
-   skills, not just the destination.
+> Conclude with a forward-looking professional profile and a contact/connect
+> section (such as a LinkedIn link or professional email, preferred contact, or
+> placeholders). Explain how you plan to carry the technical communication
+> skills from this portfolio into upcoming internships, clinical placements,
+> graduate studies, or your post-graduation career.
+>
+> A professional bio is always in third person. Rather than saying, "I am
+> Shankar Paudel, and I have a PhD in Technical Communication," you say,
+> "Shankar Paudel has a PhD in Technical Communication." He graduated from the
+> University of Texas at El Paso."
 </div>
 
 ## Contact
 
-<div class="todo" markdown="1">
-**Confirm or replace every link below.** The LinkedIn URL is a placeholder and
-will 404 as written &mdash; either replace it with your real profile or delete
-the line. Also confirm the email: `docs/_config.yml` currently lists
-`digmz742@gmail.com`, and your git account uses `diegomtz1080@gmail.com`.
-State which one you prefer to be contacted at.
-</div>
-
 - **Email:** [{{ site.email }}](mailto:{{ site.email }}) &mdash; preferred contact
 - **GitHub:** [github.com/{{ site.github_username }}](https://github.com/{{ site.github_username }})
-- **LinkedIn:** [TODO: add your LinkedIn URL](https://www.linkedin.com/in/your-profile/)
+- **LinkedIn:** [linkedin.com/in/diego-martinez-435441396](https://www.linkedin.com/in/diego-martinez-435441396/)

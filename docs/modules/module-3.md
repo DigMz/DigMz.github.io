@@ -45,23 +45,15 @@ been redacted or blurred in this public copy.
 ### Reflection
 
 <div class="todo" markdown="1">
-**Write your Module 3 reflection here: 150 words minimum.** The rubric asks
-this reflection to address three things, so make sure each one is clearly
-present:
+**TODO: Module 3 reflection, 150+ words.** Replace this callout with your own
+writing.
 
-1. **What you did in this module** &mdash; the assignment, its purpose, and who
-   the intended audience was.
-2. **What challenged you** &mdash; be concrete about a specific difficulty and
-   how you worked through it.
-3. **What rhetorical or design choices were effective** &mdash; name the actual
-   choices (document structure, headings, visuals, tone, level of technical
-   detail for the audience) and explain *why* they worked.
+From the Module 5 assignment guidelines:
 
-Points from the report you could build on: working with a partner; designing
-survey questions that mixed short-answer and open-ended items; turning the
-results into charts; weighting the decision matrix (usability and error
-reduction at 40%); and showing each prototype side by side with the original
-page.
-
-Delete this callout once your reflection replaces it.
+> Showcase the work you created in each of the four modules. You can embed
+> your final submissions, flyers you created, or take screenshots of certain
+> portions of your assignments and write a 150+ word reflection about each
+> module. The reflection should focus on what you did in each module, what
+> challenged you, and what rhetorical or design choices were effective. You
+> can also use other relevant pictures in each section.
 </div>

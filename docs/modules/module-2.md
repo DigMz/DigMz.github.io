@@ -31,23 +31,15 @@ closes with a troubleshooting table and the full source code in an appendix.
 ### Reflection
 
 <div class="todo" markdown="1">
-**Write your Module 2 reflection here: 150 words minimum.** The rubric asks
-this reflection to address three things, so make sure each one is clearly
-present:
+**TODO: Module 2 reflection, 150+ words.** Replace this callout with your own
+writing.
 
-1. **What you did in this module** &mdash; the assignment, its purpose, and who
-   the intended audience was.
-2. **What challenged you** &mdash; be concrete about a specific difficulty and
-   how you worked through it.
-3. **What rhetorical or design choices were effective** &mdash; name the actual
-   choices (document structure, headings, visuals, tone, level of technical
-   detail for the audience) and explain *why* they worked.
+From the Module 5 assignment guidelines:
 
-Points from your own transmittal memo you could build on: you scoped down from
-chess and checkers because those manuals would have run past 30 steps; you
-split the steps at points where the reader sees a visible change in the
-terminal; you marked failure points with warnings and cautions; and you kept
-figures simple with CRAP principles and contrasting colors.
-
-Delete this callout once your reflection replaces it.
+> Showcase the work you created in each of the four modules. You can embed
+> your final submissions, flyers you created, or take screenshots of certain
+> portions of your assignments and write a 150+ word reflection about each
+> module. The reflection should focus on what you did in each module, what
+> challenged you, and what rhetorical or design choices were effective. You
+> can also use other relevant pictures in each section.
 </div>
