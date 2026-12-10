@@ -30,16 +30,4 @@ closes with a troubleshooting table and the full source code in an appendix.
 
 ### Reflection
 
-<div class="todo" markdown="1">
-**TODO: Module 2 reflection, 150+ words.** Replace this callout with your own
-writing.
-
-From the Module 5 assignment guidelines:
-
-> Showcase the work you created in each of the four modules. You can embed
-> your final submissions, flyers you created, or take screenshots of certain
-> portions of your assignments and write a 150+ word reflection about each
-> module. The reflection should focus on what you did in each module, what
-> challenged you, and what rhetorical or design choices were effective. You
-> can also use other relevant pictures in each section.
-</div>
+In this one, I created a manual for beginner programmers on how to create a simple terminal tic-tac-toe game in C using the ncurses library. This one was particularly difficult for me. The requirements for the proejct were broad, only needing an instructional document for something in my field, and I had started with grander ideas for what it could’ve shown, being a whole game of chess. However, the scope was way too big. The code itself on word format would extend over 20 pages. So I lowered the scope to checkers. Still too large. Tic Tac Toe ended up being the right fit, though still somewhat lengthy. I opted to format the manual into a series of programs scaling up in feature count until complete. Each focused on introducing part of the game while still being runnable. I tried to keep the rhetoric neutral and informative in nature. Overall, this module was another lesson in the tapestry of mistakes where I make the project too big, though I may or may not learn.
