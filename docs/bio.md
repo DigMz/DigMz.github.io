@@ -6,11 +6,11 @@ permalink: /bio/
 
 # Professional Bio
 
-Diego Martinez is a Computer Science student at the University of Texas Rio Grande Valley who plans to build a career in software engineering. His interest in computers carries into personal projects such as VE2D, a 2.5D game engine written in C++ with Vulkan and SDL3, and PunchKO, a 2D boxing game built in Java with OpenGL and SDL.
+I am Diego Martinez, a Computer Science student at the University of Texas Rio Grande Valley who plans to build a career in software engineering. I've carried this interest in a series of personal projects, such as VE2D, a 2.5D game engine using C++ with Vulkan and SDL3, PunchKO, a 2D boxing game demo built with Java, OpenGL, and SD, and some others.
 
-In ENGL 3342 Technical Communication, Diego wrote a step-by-step manual that teaches beginner programmers to build a terminal tic tac toe game in C, co-authored a usability report recommending a redesign of UTRGV's ASSIST student site, and designed a flyer on responsible AI use. The lesson he takes from this work is that effective communication starts with the audience: what readers already know decides how much to abstract and how much detail to give.
+In ENGL 3342 Technical Communication, I learned many things surrounding technical writing through the assignments and readings throughout the semester. My view on technical writing was expanded into something more careful and considerate. Not just plainly saying what needs to be said, but focusing on the context, audience, and more to best communicate to others.
 
-Diego plans to carry that habit into internships and his software engineering career. He intends to write documentation, code comments, and commit histories that teammates and his own future self can follow, to choose the medium that best fits each message, and to seek a second opinion before he ships his work.
+I plan to carry what I've learned into my career. In internships and work I find in the future. I will use it to write better documentation, comments, commits and more so that those working with me can take advantage and be to the best of their ability. I'll make sure to take advantage of my audience, my medium, and more, as well as getting a second opinion here and there.
 
 ## Contact
 
