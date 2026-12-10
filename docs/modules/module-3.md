@@ -2,32 +2,44 @@
 layout: page
 title: "Module 3"
 permalink: /modules/module-3/
-summary: "TODO: one-line description of the Module 3 assignment."
+summary: "Impractical ASSIST: a group recommendation report, backed by a student survey, proposing a redesign of UTRGV's ASSIST registration site."
 ---
 
-## TODO: Assignment title
+## Recommendation Report: Impractical ASSIST
 
-<div class="todo" markdown="1">
-**Replace `summary` in this page's front matter** with a one-line description
-of the assignment. It appears on the Home page and the Modules overview card.
-
-**Replace the heading above** with the real assignment name (for example,
-"Technical Definition" or "Instruction Set").
-</div>
+*Group project with Emily Guerrero.*
 
 ### The artifact
 
-<div class="todo" markdown="1">
-**Add your final submission here.** Two options:
+Module 3 is a recommendation report addressed to UTRGV's U Central department.
+It argues that the ASSIST student site, which students use to register for
+classes and check grades and degree plans, has usability and accessibility
+problems: an outdated registration page, small hard-to-read text, navigation
+links that do not work, and menu options that are rarely used.
 
-- **A PDF (recommended).** Put the file in `docs/assets/docs/`, then replace
-  this callout with:
-  `{% raw %}{% include embed.html src="/assets/docs/module-3.pdf" title="Module 3: Your Title" %}{% endraw %}`
-  Committing the PDF to the repo avoids the broken Google Drive sharing
-  permissions the assignment checklist warns about.
-- **Screenshots.** Put images in `docs/assets/images/` and add them with
-  `![Descriptive alt text](/assets/images/your-file.png)`. Every image needs
-  real alt text describing what it shows.
+The report is built on primary research: a ten-question survey of UTRGV
+students with charts of the results. A weighted decision matrix compares
+keeping the current design, a light redesign, and a full redesign and
+restructuring. The recommended option is then shown through low-fidelity
+prototypes that put each redesigned page beside the original, with an
+implementation timeline.
+
+{% include embed.html src="/assets/docs/module-3.pdf" title="Module 3: Impractical ASSIST Recommendation Report" %}
+
+Student ID numbers and screenshots of personal student-profile records have
+been redacted or blurred in this public copy.
+
+<div class="figure-pair">
+  <figure>
+    <img src="{{ '/assets/images/module-3-registration-original.png' | relative_url }}"
+         alt="The original ASSIST Registration page: a dense list of small blue text links with one-line descriptions, such as Prepare for Registration, Register or Drop Classes, and Browse Course Catalog, inside a gray bordered box." />
+    <figcaption>Original Registration page.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/images/module-3-registration-redesign.png' | relative_url }}"
+         alt="The redesigned Registration page prototype: a large centered Registration heading above five card-style buttons with icons and readable descriptions, including Prepare For Registration, Register or Drop Classes, Plan Ahead, Browse Classes, and Registration Information." />
+    <figcaption>Redesigned Registration page prototype.</figcaption>
+  </figure>
 </div>
 
 ### Reflection
@@ -44,6 +56,12 @@ present:
 3. **What rhetorical or design choices were effective** &mdash; name the actual
    choices (document structure, headings, visuals, tone, level of technical
    detail for the audience) and explain *why* they worked.
+
+Points from the report you could build on: working with a partner; designing
+survey questions that mixed short-answer and open-ended items; turning the
+results into charts; weighting the decision matrix (usability and error
+reduction at 40%); and showing each prototype side by side with the original
+page.
 
 Delete this callout once your reflection replaces it.
 </div>

@@ -34,6 +34,12 @@ callout entirely. The assignment asks this section to cover:
    This third part carries the most weight: name something specific that
    changed in how you write, not just that you "learned a lot."
 
+   A ready-made "before" for this comparison: in your Module 1 email
+   (September) you described software engineering communication as Git
+   commits, issue trackers, and documentation for teammates. Your "after" can
+   draw on what Modules 2&ndash;4 added: writing for a beginner audience,
+   backing a recommendation with user research, and checking AI output.
+
 **Replace the placeholder image.** Save your photo or avatar to
 `docs/assets/images/`, then swap the `<svg>` block above for an image tag:
 

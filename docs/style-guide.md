@@ -19,6 +19,12 @@ The scaffolding below gives you 3 principles with room for a 4th. Keep the
 structure (a named principle, then a short "why it matters" explanation), since
 a scannable format is itself good technical communication. Replace **all**
 bracketed text.
+
+Your modules already give each principle a concrete example to point to:
+the Module 2 manual (stating prerequisites, numbered steps the reader can
+verify with `make`, warnings at failure points), the Module 3 report (testing
+a design with real users before recommending it), and the Module 4 workshop
+(reviewing AI-written code and docs before trusting them).
 </div>
 
 A practical guide for writing in **[TODO: your field]**.
