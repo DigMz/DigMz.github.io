@@ -40,7 +40,7 @@ resolves the Gemfile from scratch and fails on `wdm` — a Windows-only gem that
 **The portfolio is intentionally unfinished.** The remaining `TODO` markers are scaffolding for
 prose that only the repo owner can write: the four module reflections, the Home welcome synthesis,
 the style-guide principles, and the professional bio. Each callout quotes the exact Module 5
-assignment prompt for its section. The owner has asked not to have this prose written for them. They render as loud orange
+assignment prompt for its section. The owner wrote these sections themselves; only the Bio is a Claude draft, written at their request for them to edit. They render as loud orange
 dashed `.todo` callouts on the page, by design, so none ships unnoticed.
 
 **Do not invent this content.** It is the owner's actual coursework, academic history, and personal

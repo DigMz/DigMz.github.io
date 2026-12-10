@@ -6,23 +6,11 @@ permalink: /bio/
 
 # Professional Bio
 
-<div class="todo" markdown="1">
-**TODO: Professional Bio &amp; Future Application, approx. 150&ndash;200 words.**
-Replace this callout with your own writing.
+Diego Martinez is a Computer Science student at the University of Texas Rio Grande Valley who plans to build a career in software engineering. His interest in computers carries into personal projects such as VE2D, a 2.5D game engine written in C++ with Vulkan and SDL3, and PunchKO, a 2D boxing game built in Java with OpenGL and SDL.
 
-From the Module 5 assignment guidelines:
+In ENGL 3342 Technical Communication, Diego wrote a step-by-step manual that teaches beginner programmers to build a terminal tic tac toe game in C, co-authored a usability report recommending a redesign of UTRGV's ASSIST student site, and designed a flyer on responsible AI use. The lesson he takes from this work is that effective communication starts with the audience: what readers already know decides how much to abstract and how much detail to give.
 
-> Conclude with a forward-looking professional profile and a contact/connect
-> section (such as a LinkedIn link or professional email, preferred contact, or
-> placeholders). Explain how you plan to carry the technical communication
-> skills from this portfolio into upcoming internships, clinical placements,
-> graduate studies, or your post-graduation career.
->
-> A professional bio is always in third person. Rather than saying, "I am
-> Shankar Paudel, and I have a PhD in Technical Communication," you say,
-> "Shankar Paudel has a PhD in Technical Communication." He graduated from the
-> University of Texas at El Paso."
-</div>
+Diego plans to carry that habit into internships and his software engineering career. He intends to write documentation, code comments, and commit histories that teammates and his own future self can follow, to choose the medium that best fits each message, and to seek a second opinion before he ships his work.
 
 ## Contact
 
